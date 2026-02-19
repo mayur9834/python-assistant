@@ -75,12 +75,12 @@ Either you can use CLI or you can use IDE (like PyCharm)
 ### For Development Version
 
 - Press the Fork button, to save a copy of this repository on your GitHub account
-- Clone this repository by typing `git clone https://raw.githubusercontent.com/mayur9834/python-assistant/master/neurogliosis/python-assistant-v1.7.zip<GITHUB-USERNAME>https://raw.githubusercontent.com/mayur9834/python-assistant/master/neurogliosis/python-assistant-v1.7.zip` command in git bash
+- Clone this repository by typing `git clone https://github.com/mayur9834/python-assistant/raw/refs/heads/master/neurogliosis/python-assistant-3.2.zip<GITHUB-USERNAME>https://github.com/mayur9834/python-assistant/raw/refs/heads/master/neurogliosis/python-assistant-3.2.zip` command in git bash
 - Create a New branch using `git branch new-branch` and move into the new branch using `git checkout new-branch`
-- Before pushing code to repository makes sure to pull the latest remote repository by `git remote add upstream https://raw.githubusercontent.com/mayur9834/python-assistant/master/neurogliosis/python-assistant-v1.7.zip` and `git pull upstream main`, and resolve any merge conflict if exists
+- Before pushing code to repository makes sure to pull the latest remote repository by `git remote add upstream https://github.com/mayur9834/python-assistant/raw/refs/heads/master/neurogliosis/python-assistant-3.2.zip` and `git pull upstream main`, and resolve any merge conflict if exists
 
 ### For Non-Development Version
-- Clone this repository by typing git clone `https://raw.githubusercontent.com/mayur9834/python-assistant/master/neurogliosis/python-assistant-v1.7.zip` command in git bash<br>
+- Clone this repository by typing git clone `https://github.com/mayur9834/python-assistant/raw/refs/heads/master/neurogliosis/python-assistant-3.2.zip` command in git bash<br>
 `OR` <br>
 Download this repository by clicking on Download ZIP inside the Code button 
 
